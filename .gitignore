@@ -1,0 +1,11 @@
+# the original game and everything made from it
+iso/
+original/
+extracted/
+decomp/
+game/
+dist/
+scratch/
+__pycache__/
+wrapper/bin/
+*.obj
